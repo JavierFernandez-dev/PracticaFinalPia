@@ -1,4 +1,4 @@
-# 📰 Detector de Fake News e Intención de Titulares con IA
+# Detector de Fake News e Intención de Titulares con IA
 
 Este proyecto es una aplicación web interactiva desarrollada con **Streamlit** que utiliza modelos avanzados de Procesamiento de Lenguaje Natural (NLP) para analizar flujos de noticias y URLs directas. Su objetivo principal es identificar la veracidad del contenido (posibles noticias falsas) y evaluar el estilo de redacción (detección de clickbait y sensacionalismo).
 
@@ -20,7 +20,7 @@ Ejecutar el comando: pip install -r requirements.txt
 # 5. Lanzar la aplicación web
 .\env\Scripts\python.exe -m streamlit run app.py
 
-## 🚀 Características Principales
+##  Características Principales
 
 1. **Buscador Temático Global (API):** Conexión directa con `NewsAPI` para buscar y descargar artículos de prensa sobre cualquier palabra clave o tema de actualidad en español.
 2. **Web Scraping Integrado:** Extracción automatizada del título y cuerpo de texto de artículos mediante enlaces directos utilizando `BeautifulSoup4`.
@@ -40,7 +40,7 @@ Ejecutar el comando: pip install -r requirements.txt
 
 ---
 
-## 📦 Instalación y Configuración
+##  Instalación y Configuración
 
 1. **Clonar o descargar el repositorio:**
    Asegúrate de tener el archivo `app.py` en tu directorio local de trabajo.
@@ -53,7 +53,7 @@ Ejecutar el comando: pip install -r requirements.txt
 
 ---
 
-## 💻 Ejecución de la Aplicación
+##  Ejecución de la Aplicación
 
 Para iniciar el servidor local de la aplicación, abre tu terminal, sitúate en la carpeta del proyecto y ejecuta:
 
@@ -72,7 +72,7 @@ Si Windows bloquea la ejecución directa de scripts o no localiza el comando glo
 
 ---
 
-## 👥 Estructura del Proyecto
+##  Estructura del Proyecto
 
 ```text
 ├── app.py              # Script principal con la lógica de Streamlit, Scraping e Inferencia.
@@ -81,5 +81,5 @@ Si Windows bloquea la ejecución directa de scripts o no localiza el comando glo
 
 ---
 
-## 📄 Licencia y Créditos
+##  Licencia y Créditos
 Proyecto desarrollado como propuesta práctica de NLP y Big Data, utilizando modelos abiertos provistos por la comunidad de Hugging Face y la suite de interfaces ágiles de Streamlit.
